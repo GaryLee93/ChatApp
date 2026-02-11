@@ -4,6 +4,9 @@
 package chatapp;
 
 import org.junit.jupiter.api.Test;
+
+import com.gary.chatapp.App;
+
 import static org.junit.jupiter.api.Assertions.*;
 
 class AppTest {
